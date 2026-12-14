@@ -1,77 +1,139 @@
-<<<<<<< HEAD
-# Welcome to your Lovable project
 
-## Project info
 
-**URL**: https://lovable.dev/projects/0754387b-f1f8-4432-b88f-99c04452612a
+<div align="center">
 
-## How can I edit this code?
+# 💰 Financial Advisory
 
-There are several ways of editing your application.
+### Smart Money Management Dashboard
 
-**Use Lovable**
+A modern and user-friendly finance management web application designed to help users organize their finances and make smarter financial decisions.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/0754387b-f1f8-4432-b88f-99c04452612a) and start prompting.
+![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-Changes made via Lovable will be committed automatically to this repo.
+</div>
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 📌 About The Project
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+**Financial Advisory** is a finance-focused web application built to provide a clean and accessible interface for personal finance management.
 
-Follow these steps:
+The project aims to make financial information easier to organize and understand through a modern web interface.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## ✨ Project Goals
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+- Organize personal financial information.
+- Help users track income and expenses.
+- Support budget planning and savings goals.
+- Provide a clean and user-friendly experience.
+- Present financial information in an understandable way.
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 🛠️ Tech Stack
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| TypeScript | Type-safe development |
+| Vite | Development and build tool |
+| Tailwind CSS | Styling |
+| shadcn/ui | UI components |
+| React Router | Navigation |
+| Recharts / Chart.js | Data visualization libraries |
+| Lucide React | Icons |
+
+## 📂 Project Structure
+
+```text
+financial_advisory/
+│
+├── public/              # Static assets
+├── src/                 # Application source code
+│
+├── .gitignore           # Git ignored files
+├── index.html           # Main HTML file
+├── package.json         # Project dependencies
+├── package-lock.json    # Dependency lock file
+├── tailwind.config.ts   # Tailwind configuration
+├── tsconfig.json        # TypeScript configuration
+└── vite.config.ts       # Vite configuration
+```
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Aadarsh07sahu/financial_advisory.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd financial_advisory
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Open the local URL displayed in your terminal.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 📜 Available Scripts
 
-**Use GitHub Codespaces**
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Create production build |
+| `npm run build:dev` | Create development build |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run ESLint |
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 🚀 Future Improvements
 
-## What technologies are used for this project?
+- Enhanced financial analytics and insights.
+- Improved income and expense tracking.
+- Budget management features.
+- Savings goal management.
+- Responsive design improvements.
+- Secure authentication and data storage.
 
-This project is built with:
+## 🤝 Contributing
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Contributions, suggestions, and improvements are welcome.
 
-## How can I deploy this project?
+1. Fork this repository.
+2. Create a new branch.
+3. Make your changes.
+4. Commit your changes.
+5. Submit a Pull Request.
 
-Simply open [Lovable](https://lovable.dev/projects/0754387b-f1f8-4432-b88f-99c04452612a) and click on Share -> Publish.
+## 👨‍💻 Author
 
-## Can I connect a custom domain to my Lovable project?
+**Aadarsh Sahu**
 
-Yes, you can!
+- GitHub: [@Aadarsh07sahu](https://github.com/Aadarsh07sahu)
+- Repository: [Financial Advisory](https://github.com/Aadarsh07sahu/financial_advisory)
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+---
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
-=======
-# financial_advisory
->>>>>>> 1371084fe2728929f19364cdca09188e5d0932d4
+<div align="center">
+
+### ⭐ If you like this project, give it a star!
+
+**Built with ❤️ using React, TypeScript & Vite.**
+
+</div>
+
